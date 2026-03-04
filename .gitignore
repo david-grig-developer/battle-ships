@@ -1,0 +1,17 @@
+# Зависимости
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Сборка
+dist/
+client/dist/
+
+# Переменные окружения (пароли и ключи)
+.env
+.env.local
+
+# Логи и кэш
+npm-debug.log*
+.DS_Store
+.eslintcache
