@@ -8,6 +8,18 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+app.get("/api/test", (req, res) => {
+  res.json({ message: "MERN стек работает!" });
+});
+
+app.get("/api/status", (req, res) => {
+  res.json({
+    status: "working",
+    db: mongoose.connection.readyState === 1 ? "connected" : "disconnected",
+    time: new Date().toLocaleTimeString(),
+  });
+});
+
 const PORT = process.env.PORT || 5000;
 
 mongoose
